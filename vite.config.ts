@@ -8,4 +8,9 @@ export default defineConfig({
     vue(),
     tailwindcss(),
   ],
+  server: {
+    port: 40817,
+    host: '0.0.0.0',
+    open: true
+  }
 })
