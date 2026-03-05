@@ -30,3 +30,8 @@ dist-ssr
 
 # Trae AI
 .trae
+
+# Design & Planning Documents (Internal)
+docs/
+prototype/
+PLAN.md
